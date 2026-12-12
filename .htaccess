@@ -1,0 +1,5 @@
+AuthType Basic
+AuthName "Protected Area"
+AuthUserFile /.htpasswd
+https://ajymali17-art.github.io/Astana/папка/test.php
+Require valid-user
